@@ -13,6 +13,13 @@ My broader portfolio includes BLACKOUT, a psychological and technological thrill
 
 Through these projects, I aim to create entertaining, intellectually engaging and emotionally grounded stories that encourage curiosity about human experience.
 
+## Applied Research
+
+### Logline:
+Veronica ("Ronny"), an eccentric scientist with questionable social skills is recruited to lead an interdisciplinary research team studying a child with accelerated development, discovering that understanding human behavior may be easier than navigating it.
+
+Coming soon!
+
 ## Introvirgo™
 
 A memoir anthology collection in progress.
