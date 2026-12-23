@@ -14,23 +14,22 @@ My broader portfolio includes BLACKOUT, a psychological and technological thrill
 Through these projects, I aim to create entertaining, intellectually engaging and emotionally grounded stories that encourage curiosity about human experience.
 
 ## Applied Research
-
-### Logline
+---
 Veronica ("Ronny"), an eccentric scientist with questionable social skills is recruited to lead an interdisciplinary research team studying a child with accelerated development, discovering that understanding human behavior may be easier than navigating it.
 
 <i>Coming soon!</i>
 
 
 ## Oh, So You Think You're Better Than Me?
-### Dad's Garage Sketch Comedy Writing Class: Final Partner Scene
-
+### Sketch Comedy Writing Class at Dad's Garage Theatre Group: Final Partner Scene
+---
 <iframe src="https://victoriamccray.github.io/assets/img/better_than_me_9_30.pdf" width="100%" height="800px"></iframe>
 
 <br><br>
 <i>Hormone joke provided by Victoria's brother</i>
 
 ## Introvirgo™
-
+---
 A memoir anthology collection in progress.
 
 ### Chapter 1: Setup
