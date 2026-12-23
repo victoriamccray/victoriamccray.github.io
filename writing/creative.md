@@ -24,7 +24,6 @@ Veronica ("Ronny"), an eccentric scientist with questionable social skills is re
 ### Sketch Comedy Writing Class at Dad's Garage Theatre Group: Final Partner Scene
 ---
 <iframe src="https://victoriamccray.github.io/assets/img/better_than_me_9_30.pdf" width="100%" height="800px"></iframe>
-
 <br><br>
 <i>Hormone joke provided by Victoria's brother</i>
 
