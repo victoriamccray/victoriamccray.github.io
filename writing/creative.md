@@ -3,7 +3,7 @@ layout: page
 title: Creative Writing
 ---
 
-I am a STEM professional, screenwriter and independent creator working across television, animation and comics. My creative work explores human behavior, scientific inquiry and the ways individuals navigate complex social, familial and institutional systems.
+I am a STEM professional, screenwriter and independent creator working across television, animation and comics. My creative work explores human behavior, scientific inquiry and the ways individuals navigate complex social and institutional systems.
 
 Drawing from my professional background and personal experiences, I use comedy, psychological drama and visual storytelling to examine the relationship between intelligence, emotional experience, autonomy and belonging.
 
