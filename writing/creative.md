@@ -26,7 +26,7 @@ Coming soon!
 
 <iframe src="https://victoriamccray.github.io/assets/img/better_than_me_9_30.pdf" width="100%" height="800px"></iframe>
 
-<br></br>
+<br><br>
 <i>Hormone joke provided by Victoria's brother</i>
 
 ## Introvirgo™
