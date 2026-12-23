@@ -15,10 +15,10 @@ Through these projects, I aim to create entertaining, intellectually engaging an
 
 ## Applied Research
 
-### Logline:
+### Logline
 Veronica ("Ronny"), an eccentric scientist with questionable social skills is recruited to lead an interdisciplinary research team studying a child with accelerated development, discovering that understanding human behavior may be easier than navigating it.
 
-Coming soon!
+<i>Coming soon!</i>
 
 
 ## Oh, So You Think You're Better Than Me?
