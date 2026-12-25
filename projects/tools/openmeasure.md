@@ -230,9 +230,7 @@ description: An open-source validation toolkit for research data, measures, mode
       <h3>Interdisciplinary Scientific Validation</h3>
       <p><strong>Smith College Data Science Clinic, Spring 2027</strong></p>
       <p>Students will investigate how validation frameworks transfer across biomedical research domains, conduct reproducible experiments, and develop Decision Records, evidence maps, and accessible visualizations.</p>
-      <!-- Once the curriculum page is published, uncomment this link
-           and adjust the URL if your curriculum path differs.
-      <p><a href="{{ '/curriculum/openmeasure/' | relative_url }}">Explore the capstone curriculum &rarr;</a></p>
+      <p><a href="{{ 'curricula/data-science-capstone.md/' | relative_url }}">Explore the capstone curriculum &rarr;</a></p>
       -->
     </div>
   </section>  <section class="om-section" aria-labelledby="om-source-heading">
