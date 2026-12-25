@@ -23,9 +23,9 @@ permalink: /writing/research/right-answer-wrong-reason/
   <p>Can a model get the right answer while learning the wrong concepts? Presented as a spotlight talk and poster at NeurIPS 2026, this interactive educational resource explores reasoning shortcuts through neurosymbolic learning, cognitive science and measurement validity.</p>
   <p class="rs-links"><a href="#slides">Presentation</a><a href="#demo">Interactive demo</a><a href="https://github.com/victoriamccray/neurosymbolic-reasoning-shortcuts">Source code</a><a href="https://openreview.net/forum?id=61u8jLSTDk">OpenReview paper</a></p>
   <h2 id="slides">Presentation</h2>
-  {% assign presentation = site.static_files | where: "path", "/assets/neurips-2026/deck_15min.html" | first %}
+  {% assign presentation = site.static_files | where: "path", "/assets/neurips_2026/deck_15min.html" | first %}
 {% if presentation %}
-  <iframe id="rs-slide-frame" class="rs-frame" src="{{ '/assets/neurips-2026/deck_15min.html' | relative_url }}" title="NeurIPS 2026 spotlight presentation" loading="lazy" allowfullscreen></iframe>
+  <iframe id="rs-slide-frame" class="rs-frame" src="{{ '/assets/neurips_2026/deck_15min.html' | relative_url }}" title="NeurIPS 2026 spotlight presentation" loading="lazy" allowfullscreen></iframe>
   <div class="rs-slide-nav" role="group" aria-label="Presentation navigation">
     <button type="button" id="rs-slide-prev" disabled>← Previous</button>
     <output id="rs-slide-count" aria-live="polite">Loading slides…</output>
@@ -57,7 +57,7 @@ permalink: /writing/research/right-answer-wrong-reason/
   })();
   </script>
 
-  <p class="rs-small"><a href="{{ '/assets/neurips-2026/deck_15min.html' | relative_url }}">Open slides in a new page</a> · Use Previous and Next to move between complete slides.</p>
+  <p class="rs-small"><a href="{{ '/assets/neurips_2026/deck_15min.html' | relative_url }}">Open slides in a new page</a> · Use Previous and Next to move between complete slides.</p>
 {% else %}
   <div class="rs-empty">The presentation file is not hosted on this site yet. Use the spotlight talk link below to download it.</div>
 {% endif %}
