@@ -29,6 +29,8 @@ title: Research
      target="_blank" rel="noopener">View Full Paper (PDF)</a>
 </p>
 
+<p>Thank you to the Burroughs Wellcome Fund for travel support and the NeurIPS Foundation for registration support.</p>
+
 <div style="border: 1px solid #ddd; border-radius: 8px; padding: 24px; margin-bottom: 40px;">
 <h3>Barriers to Patient Agency in Health Insurer Privacy Policies: A Document Analysis of Readability, Data Sharing, and Consent Mechanics
 </h3>
