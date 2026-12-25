@@ -3,6 +3,32 @@ layout: page
 title: Research
 ---
 
+<h3>Right Answer, Wrong Reason: Reasoning Shortcuts in Neurosymbolic Learning</h3>
+
+<p>McCray, V. P. (2026). 
+  <em>NeurIPS 2026 Education Track.</em>
+  Spotlight talk and poster presentation, Sydney, Australia.
+</p>
+
+<p>
+  <a href="https://openreview.net/forum?id=61u8jLSTDk">OpenReview</a> |
+  <a href="https://github.com/victoriamccray/neurosymbolic-reasoning-shortcuts">Source Code</a>
+</p>
+
+<iframe
+  src="/assets/neurips-2026/reasoning_shortcuts_education.pdf"
+  width="100%"
+  height="650"
+  style="border: 1px solid #ddd; border-radius: 4px;"
+  title="NeurIPS 2026 Educational Resources Paper"
+  loading="lazy">
+</iframe>
+
+<p>
+  <a href="/assets/neurips-2026/reasoning_shortcuts_education.pdf"
+     target="_blank" rel="noopener">View Full Paper (PDF)</a>
+</p>
+
 <div style="border: 1px solid #ddd; border-radius: 8px; padding: 24px; margin-bottom: 40px;">
 <h3>Barriers to Patient Agency in Health Insurer Privacy Policies: A Document Analysis of Readability, Data Sharing, and Consent Mechanics
 </h3>
