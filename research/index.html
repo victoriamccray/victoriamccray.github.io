@@ -1,0 +1,113 @@
+---
+layout: page
+title: Right Answer, Wrong Reason
+subtitle: Reasoning Shortcuts in Neurosymbolic Learning
+permalink: /writing/research/right-answer-wrong-reason/
+---
+<style>
+.rs-project{color:inherit}.rs-project h2{margin:2rem 0 .65rem;font-size:1.5rem}.rs-project p{margin:.7rem 0 1rem}.rs-project .rs-meta{font:600 .88rem/1.55 "Open Sans",Arial,sans-serif;color:#666}.rs-project .rs-small{font-size:.86em;color:#555}.rs-project .rs-links{display:flex;flex-wrap:wrap;gap:.5rem 1rem;font-size:.92em}
+.rs-project .rs-demo{padding:1rem 1.15rem;border:1px solid #ddd;border-radius:5px;font:15px/1.5 "Open Sans",Arial,sans-serif;margin:1rem 0}.rs-project .rs-switch{display:flex;gap:.6rem;align-items:center;cursor:pointer;font-weight:600}.rs-project .rs-switch input{width:1.15rem;height:1.15rem;accent-color:#0085a1}
+.rs-project .rs-example{display:grid;grid-template-columns:1fr auto 1fr;gap:.6rem;align-items:center;text-align:center;margin:1rem 0;background:#f7f7f7;padding:.9rem .55rem;border-radius:4px}.rs-project .rs-example small{display:block;color:#555;font-size:.78rem}.rs-project .rs-example strong{display:block;font-family:monospace;font-size:1.35rem;letter-spacing:.12em;white-space:nowrap}.rs-project .rs-metrics{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:1rem 0}.rs-project .rs-metric{padding:.65rem .8rem;border-top:2px solid #0085a1;background:#f5f5f5}.rs-project .rs-metric strong{display:block;font-size:1.5rem;line-height:1.4}.rs-project .rs-warn{color:#955012}.rs-project .rs-note{font-size:.86rem;margin:.5rem 0 0;color:#555}.rs-project :focus-visible{outline:3px solid #0085a1;outline-offset:3px}
+.rs-project .rs-frame{display:block;width:100%;aspect-ratio:16/9;border:1px solid #ddd;background:#f5f5f5;border-radius:3px}.rs-project .rs-empty{border:1px solid #ddd;border-radius:3px;padding:1.5rem;margin:0;background:#f8f8f8;font-size:.9rem}.rs-project .rs-empty input{display:block;max-width:100%;margin:.65rem 0;font:inherit}.rs-project .rs-empty p{margin:.3rem 0}.rs-project [hidden]{display:none!important}
+
+.rs-project .rs-slide-nav{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap;margin:.7rem 0;font:600 .85rem/1.4 "Open Sans",Arial,sans-serif}
+.rs-project .rs-slide-nav button{border:1px solid #ccc;border-radius:4px;padding:.5rem .78rem;background:#fff;color:#0085a1;cursor:pointer;font:inherit}
+.rs-project .rs-slide-nav button:hover:not(:disabled){background:#edf5f6;border-color:#0085a1}
+.rs-project .rs-slide-nav button:disabled{color:#777;cursor:default;opacity:.65}
+.rs-project .rs-slide-nav output{color:#555;flex:1;text-align:center;min-width:6em}
+
+@media(max-width:480px){.rs-project .rs-demo{padding:.85rem}.rs-project .rs-example strong{font-size:1rem}.rs-project .rs-example{gap:.25rem}.rs-project .rs-metric strong{font-size:1.25rem}}
+</style>
+<article class="rs-project">
+  <p class="rs-meta"><a href="https://victoriamccray.github.io/writing/research/">Research</a> · Victoria P. McCray · NeurIPS 2026 Education Track · Sydney</p>
+  <p>Can a model get the right answer while learning the wrong concepts? Presented as a spotlight talk and poster at NeurIPS 2026, this interactive educational resource explores reasoning shortcuts through neurosymbolic learning, cognitive science and measurement validity.</p>
+  <p class="rs-links"><a href="#slides">Presentation</a><a href="#demo">Interactive demo</a><a href="https://github.com/victoriamccray/neurosymbolic-reasoning-shortcuts">Source code</a><a href="https://openreview.net/forum?id=61u8jLSTDk">OpenReview paper</a></p>
+  <h2 id="slides">Presentation</h2>
+  {% assign presentation = site.static_files | where: "path", "/assets/neurips-2026/deck_15min.html" | first %}
+{% if presentation %}
+  <iframe id="rs-slide-frame" class="rs-frame" src="{{ '/assets/neurips-2026/deck_15min.html' | relative_url }}" title="NeurIPS 2026 spotlight presentation" loading="lazy" allowfullscreen></iframe>
+  <div class="rs-slide-nav" role="group" aria-label="Presentation navigation">
+    <button type="button" id="rs-slide-prev" disabled>← Previous</button>
+    <output id="rs-slide-count" aria-live="polite">Loading slides…</output>
+    <button type="button" id="rs-slide-next" disabled>Next →</button>
+  </div>
+  <script>
+  (function(){
+    const frame=document.getElementById('rs-slide-frame');
+    if(!frame)return;
+    const prev=document.getElementById('rs-slide-prev');
+    const next=document.getElementById('rs-slide-next');
+    const count=document.getElementById('rs-slide-count');
+    const channel='mccray-neurips-slide-nav-v1';
+    function send(command){
+      if(frame.contentWindow)frame.contentWindow.postMessage({channel,command},'*');
+    }
+    window.addEventListener('message',function(event){
+      const data=event.data;
+      if(event.source!==frame.contentWindow||!data||data.channel!==channel||data.type!=='state')return;
+      if(!Number.isInteger(data.index)||!Number.isInteger(data.total)||data.total<1||data.index<0||data.index>=data.total)return;
+      count.textContent='Slide '+(data.index+1)+' of '+data.total;
+      prev.disabled=data.index===0;
+      next.disabled=data.index===data.total-1;
+    });
+    prev.addEventListener('click',()=>send('previous'));
+    next.addEventListener('click',()=>send('next'));
+    frame.addEventListener('load',()=>send('state'));
+    send('state');
+  })();
+  </script>
+
+  <p class="rs-small"><a href="{{ '/assets/neurips-2026/deck_15min.html' | relative_url }}">Open slides in a new page</a> · Use Previous and Next to move between complete slides.</p>
+{% else %}
+  <div class="rs-empty">The presentation file is not hosted on this site yet. Use the spotlight talk link below to download it.</div>
+{% endif %}
+  <p class="rs-links"><a href="https://github.com/victoriamccray/neurosymbolic-reasoning-shortcuts/blob/main/slides/deck_15min.html">Spotlight talk (HTML)</a><a href="https://github.com/victoriamccray/neurosymbolic-reasoning-shortcuts/blob/main/slides/deck.html">Full interactive lesson</a><a href="https://neurips.cc/virtual/2026/loc/sydney/179551">Conference program</a></p>
+  <h2 id="demo">Right answer, wrong concept</h2>
+  <p>Exclusive OR (XOR) outputs 1 when an odd number of its three inputs is 1. Flip two learned concepts to see why a correct output does not establish correct concept meanings.</p>
+  <div class="rs-demo">
+    <label class="rs-switch"><input id="rs-flip" type="checkbox"> Flip the meanings of A and B</label>
+    <div class="rs-example" aria-live="polite" aria-atomic="true">
+      <div><small>True concepts A B C</small><strong>0 1 0</strong></div>
+      <span aria-hidden="true">→</span>
+      <div><small>Learned concepts A B C</small><strong id="rs-example">0 1 0</strong></div>
+    </div>
+    <p style="text-align:center;margin:.3rem 0">True XOR: <strong>1</strong> &nbsp; · &nbsp; Predicted XOR: <strong id="rs-pred">1</strong></p>
+    <div class="rs-metrics" aria-live="polite" aria-atomic="true">
+      <div class="rs-metric">Task accuracy<strong id="rs-task">100%</strong></div>
+      <div class="rs-metric">Concept agreement<strong id="rs-agree">100%</strong></div>
+    </div>
+    <p class="rs-note" id="rs-explain" role="status">Both the output and the concept meanings are correct.</p>
+    <p class="rs-note">Metrics are computed over all eight input combinations. Concept agreement is per-bit accuracy. This exact example does not train a model.</p>
+  </div>
+  <h2>Explore the research</h2>
+  <p>Run the notebook to inspect MNIST architecture comparisons, concept F1, confusion matrices and simulated driving under distribution shift.</p>
+  <p class="rs-links"><a href="https://github.com/victoriamccray/neurosymbolic-reasoning-shortcuts/blob/main/reasoning_shortcuts.ipynb">Jupyter notebook</a><a href="https://github.com/victoriamccray/neurosymbolic-reasoning-shortcuts">GitHub repository</a><a href="https://github.com/victoriamccray/neurosymbolic-reasoning-shortcuts/tree/main/results">Experimental results</a></p>
+  <p><strong>Paper:</strong> McCray, V. P. (2026). <em>Right Answer, Wrong Reason: Reasoning Shortcuts in Neurosymbolic Learning.</em> NeurIPS Education Track. <a href="https://openreview.net/forum?id=61u8jLSTDk">Read on OpenReview.</a></p>
+  <h2>Acknowledgements</h2>
+  <p class="rs-small">Thank you to the Burroughs Wellcome Fund for travel support and the NeurIPS Foundation for registration support. The educational materials were prepared with assistance from Claude Code agents.</p>
+</article>
+<script>
+(function(){
+  'use strict';
+  const $=id=>document.getElementById(id);
+  const flip=$('rs-flip');
+  const rows=Array.from({length:8},(_,n)=>[(n>>2)&1,(n>>1)&1,n&1]);
+  const xor=bits=>bits.reduce((a,b)=>a^b,0);
+  const map=(bits,enabled)=>bits.map((b,i)=>b^(enabled&&i<2?1:0));
+  const pct=n=>(100*n).toFixed(n===0||n===1?0:1)+'%';
+  function render(){
+    const enabled=flip.checked;
+    const example=map([0,1,0],enabled);
+    let correct=0,agree=0;
+    rows.forEach(g=>{const c=map(g,enabled);if(xor(g)===xor(c))correct++;g.forEach((v,i)=>{if(v===c[i])agree++;});});
+    $('rs-example').textContent=example.join(' ');
+    $('rs-pred').textContent=xor(example);
+    $('rs-task').textContent=pct(correct/8);
+    $('rs-agree').textContent=pct(agree/24);
+    $('rs-agree').classList.toggle('rs-warn',enabled);
+    $('rs-explain').textContent=enabled?'All eight answers are still correct, but two of three concept meanings are reversed.':'Both the output and the concept meanings are correct.';
+  }
+  flip.addEventListener('change',render);
+  render();
+})();
+</script>
