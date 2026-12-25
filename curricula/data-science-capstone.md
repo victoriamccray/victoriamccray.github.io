@@ -3,7 +3,7 @@ layout: page
 title: Interdisciplinary Scientific Validation
 subtitle: Smith College Data Science Clinic, Spring 2027
 description: An applied data science curriculum exploring scientific validity, reproducibility, and evidence interpretation across biomedical research domains.
-permalink: /curriculum/openmeasure/
+permalink: /curricula/data-science-capstone/
 ---
 
 ## Project Overview
