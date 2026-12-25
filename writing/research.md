@@ -25,7 +25,7 @@ title: Research
 </iframe>
 
 <p>
-  <a href="/assets/neurips-2026/reasoning_shortcuts_education.pdf"
+  <a href="/assets/neurips_2026/right_answer_wrong_reason.pdf"
      target="_blank" rel="noopener">View Full Paper (PDF)</a>
 </p>
 
