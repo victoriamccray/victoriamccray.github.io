@@ -26,7 +26,7 @@ of scientific evidence.
 
 <div style="width: 100%; margin: 24px 0;">
   <iframe
-    src="{{ '/assets/pdf/openmeasure-lab-intro.pdf' | relative_url }}#toolbar=0&view=FitH"
+    src="{{ '/assets/pdf/OpenMeasure_Lab_Intro.pdf' | relative_url }}#toolbar=0&view=FitH"
     title="OpenMeasure Lab Capstone Introduction"
     style="width: 100%; height: 520px; border: 1px solid #d2dde0; border-radius: 8px;"
     loading="lazy"
