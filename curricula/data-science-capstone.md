@@ -22,6 +22,20 @@ of scientific evidence.
 [Launch Application](https://victoriamccray.github.io/openmeasure/app.html) |
 [GitHub Repository](https://github.com/victoriamccray/openmeasure)
 
+## Project Introduction
+
+<div style="width: 100%; margin: 24px 0;">
+  <iframe
+    src="{{ '/assets/pdf/openmeasure-lab-intro.pdf' | relative_url }}#toolbar=0&view=FitH"
+    title="OpenMeasure Lab Capstone Introduction"
+    style="width: 100%; height: 520px; border: 1px solid #d2dde0; border-radius: 8px;"
+    loading="lazy"
+    allowfullscreen>
+  </iframe>
+</div>
+
+[Download presentation (PDF)]({{ '/assets/pdf/openmeasure-lab-intro.pdf' | relative_url }})
+
 ## Learning Objectives
 
 - Evaluate scientific claims in relation to their intended purpose.
