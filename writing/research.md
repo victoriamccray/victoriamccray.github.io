@@ -16,7 +16,7 @@ title: Research
 </p>
 
 <iframe
-  src="/assets/neurips-2026/reasoning_shortcuts_education.pdf"
+  src="/assets/neurips_2026/right_answer_wrong_reason.pdf"
   width="100%"
   height="650"
   style="border: 1px solid #ddd; border-radius: 4px;"
