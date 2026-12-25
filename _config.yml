@@ -28,6 +28,7 @@ navbar-links:
   Curricula:
     - Hackathon: "curricula/hackathon"
     - Prompt Engineering: "curricula/prompt-engineering"
+    - Data Science Clinic: "curricula/data-science-capstone"
   Writing:
     - Research: "writing/research"
     - Creative: "writing/creative"
